@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋, I'm Ritika Goud</h1>
+<h1 align="center"></h1>
 
 <p align="center">
   <img src="./assets/assets/banner-woman.gif" width="100%" alt="A woman in a red hoodie at a retro pixel-art workstation" />
